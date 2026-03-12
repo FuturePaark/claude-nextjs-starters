@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"C:\\\\Users\\\\manbr\\\\workspace\\\\courses\\\\claude-nextjs-starters\\\\hooks\\\\\" 2>&1 || echo \"hooks 디렉토리가 존재하지 않습니다\")",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest add form input label textarea select card badge separator skeleton sonner --yes 2>&1)",
+      "Bash(npx shadcn@latest add form --yes 2>&1)",
+      "Bash(npx shadcn@latest add avatar dropdown-menu sheet tooltip tabs breadcrumb --yes 2>&1)",
+      "Bash(npx shadcn@latest add dialog alert alert-dialog progress command --yes 2>&1)",
+      "Bash(npx shadcn@latest add table checkbox scroll-area switch --yes 2>&1)",
+      "Bash(npx shadcn@latest add https://ui.shadcn.com/r/form --yes 2>&1)",
+      "Bash(npx shadcn@latest add --list 2>&1 | head -50)",
+      "Bash(npm list:*)",
+      "Bash(npm run:*)",
+      "mcp__playwright",
+      "Bash(claude mcp:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000 2>/dev/null || echo \"NOT_RUNNING\")",
+      "Bash(npx tsc:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpServers": [
+    "playwright"
+  ]
+}
