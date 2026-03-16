@@ -18,7 +18,8 @@
       "Bash(npx tsc:*)",
       "Bash(git remote:*)",
       "Bash(git push:*)",
-      "Skill(git:commit)"
+      "Skill(git:commit)",
+      "Bash(git add:*)"
     ]
   },
   "enableAllProjectMcpServers": true,
